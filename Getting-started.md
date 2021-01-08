@@ -62,6 +62,30 @@ Then, click on the upper tab named "Clock Configuration" and check the highlight
 <img src="https://github.com/geraldopugiallidepaiva/DigitalClock/blob/main/images/Getting%20started/007.png" width=50%>
 </p>
 
+Click on "Project Manager" and insert the name of the project in the first field, select the destination folder for the project in the second field and select the Toolchain IDE as "SW4STM32".
+
+<p align="center">
+<img src="https://github.com/geraldopugiallidepaiva/DigitalClock/blob/main/images/Getting%20started/008.png" width=50%>
+</p>
+
+
+
+<p align="center">
+<img src="https://github.com/geraldopugiallidepaiva/DigitalClock/blob/main/images/Getting%20started/009.png" width=50%>
+</p>
+
+Click on "GENERATE CODE".
+
+<p align="center">
+<img src="https://github.com/geraldopugiallidepaiva/DigitalClock/blob/main/images/Getting%20started/010.png" width=50%>
+</p>
+
+Click on "Open Project" and the System Workbench for STM32 software will open and import the corresponding project from STM32CubeMX.
+
+<p align="center">
+<img src="https://github.com/geraldopugiallidepaiva/DigitalClock/blob/main/images/Getting%20started/011.png" width=50%>
+</p>
+
 ## System Workbench for STM32
 
 # Library use
