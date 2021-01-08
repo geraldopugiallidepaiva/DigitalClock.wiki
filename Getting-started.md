@@ -44,21 +44,23 @@ A pop-up menu will appear with the possible attributions to the selected pin. Se
 <img src="https://github.com/geraldopugiallidepaiva/DigitalClock/blob/main/images/Getting%20started/006.png" width=50%>
 </p>
 
-Right click the same pin and click "Enter User Label".
+Repeat the process for the following pins and corresponding attributions:
+
+| Pin| Attributions|
+| :---: | :---: |
+| `PA8` | `GPIO_Output` |
+| `PA9` | `GPIO_Output` |
+| `PB4` | `GPIO_Output` |
+| `PB5` | `GPIO_Output` |
+| `PB6` | `GPIO_Output` |
+| `PB10` | `GPIO_Output` |
+| `PC7` | `GPIO_Output` |
+
+Then, click on the upper tab named "Clock Configuration" and check the highlighted fields to correspond the selections and values.
 
 <p align="center">
 <img src="https://github.com/geraldopugiallidepaiva/DigitalClock/blob/main/images/Getting%20started/007.png" width=50%>
 </p>
-
-Repeat the process for the following pins and corresponding attributions:
-
-| Pin| Attributions|
-| --- | --- |
-| `PB4` | `PB4` |
-| `PB5` | `PB4` |
-| `PB4` | `PB4` |
-| `PB4` | `PB4` |
-| `PB4` | `PB4` |
 
 ## System Workbench for STM32
 
