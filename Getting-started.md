@@ -56,6 +56,12 @@ Repeat the process for the following pins and corresponding attributions:
 | `PB10` | `GPIO_Output` |
 | `PC7` | `GPIO_Output` |
 
+Click on "Timers" > "RTC" and make the same configuration as shown.
+
+<p align="center">
+<img src="https://github.com/geraldopugiallidepaiva/DigitalClock/blob/main/images/Getting%20started/012.png" width=50%>
+</p>
+
 Then, click on the upper tab named "Clock Configuration" and check the highlighted fields to correspond the selections and values.
 
 <p align="center">
