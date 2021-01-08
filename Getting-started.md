@@ -10,15 +10,29 @@ The libraries included in this repository require the correct pin and peripheral
 ## STM32CubeMX
 After opening the STMCubeMX software, click on the "ACCESS TO BOARD SELECTOR" button, as shown below.
 
+<p align="center">
 <img src="https://github.com/geraldopugiallidepaiva/DigitalClock/blob/main/images/Getting%20started/001.png" width=50%>
+</p>
 
 Type the "NUCLEO-F103RB" board name in the upper left corner part number. The corresponding board will appear on the lower right corner.
 
+<p align="center">
 <img src="https://github.com/geraldopugiallidepaiva/DigitalClock/blob/main/images/Getting%20started/002.png" width=50%>
+</p>
 
 Click on the "Start Project" button in the upper right corner, as shown below.
 
+<p align="center">
 <img src="https://github.com/geraldopugiallidepaiva/DigitalClock/blob/main/images/Getting%20started/003.png" width=50%>
+</p>
+
+A pop-up will appear asking for the default peripheral initialization for the selected board. Click "Yes" to automatically perform clock, debug interface and on-board GPIO configuration for the NUCLEO-F103RB.
+
+<p align="center">
+<img src="https://github.com/geraldopugiallidepaiva/DigitalClock/blob/main/images/Getting%20started/004.png" width=20%>
+</p>
+
+A new screen will open with the microcontroller dysplayed on the right and a menu on the left. The first 
 
 ## System Workbench for STM32
 
