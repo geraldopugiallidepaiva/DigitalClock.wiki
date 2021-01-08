@@ -93,6 +93,9 @@ Click on "Open Project" and the System Workbench for STM32 software will open an
 </p>
 
 ## System Workbench for STM32
+Download the library files from the [link](https://github.com/geraldopugiallidepaiva/DigitalClock/archive/main.zip) and extract the "library" folder.
+
+
 
 # Library use
 
