@@ -32,7 +32,33 @@ A pop-up will appear asking for the default peripheral initialization for the se
 <img src="https://github.com/geraldopugiallidepaiva/DigitalClock/blob/main/images/Getting%20started/004.png" width=20%>
 </p>
 
-A new screen will open with the microcontroller dysplayed on the right and a menu on the left. The first step will be the pin functionality selection. As an example, we will configure PA0 as an analog input pin. First, click on the pin displayed on the microcontroller image
+A new screen will open with the microcontroller dysplayed on the right and a menu on the left. The first step will be the pin functionality selection. As an example, we will configure PA0 as an analog input pin. First, click on the pin displayed on the microcontroller image.
+
+<p align="center">
+<img src="https://github.com/geraldopugiallidepaiva/DigitalClock/blob/main/images/Getting%20started/005.png" width=50%>
+</p>
+
+A pop-up menu will appear with the possible attributions to the selected pin. Select "AD1_IN0", which corresponds to connect the pin to an Analog to Digital Converter input, more specifically, the input 0 from the ADC1 peripheral.
+
+<p align="center">
+<img src="https://github.com/geraldopugiallidepaiva/DigitalClock/blob/main/images/Getting%20started/006.png" width=50%>
+</p>
+
+Right click the same pin and click "Enter User Label".
+
+<p align="center">
+<img src="https://github.com/geraldopugiallidepaiva/DigitalClock/blob/main/images/Getting%20started/007.png" width=50%>
+</p>
+
+Repeat the process for the following pins and corresponding attributions:
+
+| Pin| Attributions|
+| --- | --- |
+| `PB4` | `PB4` |
+| `PB5` | `PB4` |
+| `PB4` | `PB4` |
+| `PB4` | `PB4` |
+| `PB4` | `PB4` |
 
 ## System Workbench for STM32
 
