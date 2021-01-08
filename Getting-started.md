@@ -68,7 +68,7 @@ Click on "Project Manager" and insert the name of the project in the first field
 <img src="https://github.com/geraldopugiallidepaiva/DigitalClock/blob/main/images/Getting%20started/008.png" width=50%>
 </p>
 
-
+Click on "Code Generator" and make sure the select items correspond to the image below.
 
 <p align="center">
 <img src="https://github.com/geraldopugiallidepaiva/DigitalClock/blob/main/images/Getting%20started/009.png" width=50%>
