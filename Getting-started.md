@@ -32,7 +32,7 @@ A pop-up will appear asking for the default peripheral initialization for the se
 <img src="https://github.com/geraldopugiallidepaiva/DigitalClock/blob/main/images/Getting%20started/004.png" width=20%>
 </p>
 
-A new screen will open with the microcontroller dysplayed on the right and a menu on the left. The first 
+A new screen will open with the microcontroller dysplayed on the right and a menu on the left. The first step will be the pin functionality selection. As an example, we will configure PA0 as an analog input pin. First, click on the pin displayed on the microcontroller image
 
 ## System Workbench for STM32
 
