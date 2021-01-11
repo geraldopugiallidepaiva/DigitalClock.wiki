@@ -4,7 +4,7 @@ This project is originally developed using [STM32CubeMX](https://www.st.com/en/d
 In order to use the libraries and examples provided in this page, it is necessary to have both softwares fully installed in your computer. For further information about each software, refer to the [STM32CubeMX documentation page](https://www.st.com/en/development-tools/stm32cubemx.html#documentation) and [System Workbench for STM32 documentation page](https://www.st.com/en/development-tools/sw4stm32.html#documentation).
 
 # Dependencies
-The libraries included in this repository require the correct pin and peripheral initialization using the STM32CubeMX software and also must be properly added and configured for use in System Workbench for STM32. The procedures are described below for the NUCLEO-F103RB Board and the LCD Shield. When necessary, the steps must be altered for the specific devices used.
+Thle Alarm Clock library uses the [4ilo/HD44780-Stm32HAL](https://github.com/4ilo/HD44780-Stm32HAL/tree/master/lcd_lib) LCD libraries lcd.c and lcd.h  properly revised to fit the application, which are already included in the library files. Furthermore, ST HAL library is necessary for GPIO, ADC and RTC initialization, and the correct pin and peripheral initialization using the STM32CubeMX software and also must be properly added and configured for use in System Workbench for STM32. The procedures are described below for the NUCLEO-F103RB Board and the LCD Shield. When necessary, the steps must be altered for the specific devices used.
 
 # Configuration procedures
 ## STM32CubeMX
