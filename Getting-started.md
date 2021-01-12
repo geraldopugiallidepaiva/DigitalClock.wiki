@@ -96,13 +96,13 @@ Click on "Open Project" and the System Workbench for STM32 software will open an
 ## System Workbench for STM32
 Download the library files from the [link](https://github.com/geraldopugiallidepaiva/DigitalClock/archive/main.zip) and extract the "library" folder.
 
-In the "example" project, click on "File" &#8594; "Import"
+In the "example" project, click on <code>File</code> &#8594; <code>Import</code>
 
 <p align="center">
 <img src="https://github.com/geraldopugiallidepaiva/DigitalClock/blob/main/images/Getting%20started/013.png" width=50%>
 </p>
 
-Go to "General" &#8594; "File System" and click Next.
+Go to <code>General</code> &#8594; <code>File System</code> and click Next.
 
 <p align="center">
 <img src="https://github.com/geraldopugiallidepaiva/DigitalClock/blob/main/images/Getting%20started/014.png" width=50%>
@@ -114,7 +114,17 @@ Browse for the "library" folder previously downloaded and make sure to select al
 <img src="https://github.com/geraldopugiallidepaiva/DigitalClock/blob/main/images/Getting%20started/015.png" width=50%>
 </p>
 
+In the "example" project, click on "File" &#8594; "Properties"
 
+<p align="center">
+<img src="https://github.com/geraldopugiallidepaiva/DigitalClock/blob/main/images/Getting%20started/016.png" width=50%>
+</p>
+
+Go to "C/C++ Build" &#8594; "Properties"
+
+<p align="center">
+<img src="https://github.com/geraldopugiallidepaiva/DigitalClock/blob/main/images/Getting%20started/016.png" width=50%>
+</p>
 
 # Library use
 
