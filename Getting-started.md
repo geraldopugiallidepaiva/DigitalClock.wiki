@@ -9,25 +9,25 @@ Furthermore, ST HAL library is necessary for GPIO, ADC and RTC initialization, a
 
 # Configuration procedures
 ## STM32CubeMX
-After opening the STMCubeMX software, click on the "ACCESS TO BOARD SELECTOR" button, as shown below.
+After opening the STMCubeMX software, click on the <code>ACCESS TO BOARD SELECTOR</code> button, as shown below.
 
 <p align="center">
 <img src="https://github.com/geraldopugiallidepaiva/DigitalClock/blob/main/images/Getting%20started/001.png" width=50%>
 </p>
 
-Type the "NUCLEO-F103RB" board name in the upper left corner part number. The corresponding board will appear on the lower right corner.
+Type the <code>NUCLEO-F103RB</code> board name in the upper left corner part number. The corresponding board will appear on the lower right corner.
 
 <p align="center">
 <img src="https://github.com/geraldopugiallidepaiva/DigitalClock/blob/main/images/Getting%20started/002.png" width=50%>
 </p>
 
-Click on the "Start Project" button in the upper right corner, as shown below.
+Click on the <code>Start Project</code> button in the upper right corner, as shown below.
 
 <p align="center">
 <img src="https://github.com/geraldopugiallidepaiva/DigitalClock/blob/main/images/Getting%20started/003.png" width=50%>
 </p>
 
-A pop-up will appear asking for the default peripheral initialization for the selected board. Click "Yes" to automatically perform clock, debug interface and on-board GPIO configuration for the NUCLEO-F103RB.
+A pop-up will appear asking for the default peripheral initialization for the selected board. Click <code>Yes</code> to automatically perform clock, debug interface and on-board GPIO configuration for the NUCLEO-F103RB.
 
 <p align="center">
 <img src="https://github.com/geraldopugiallidepaiva/DigitalClock/blob/main/images/Getting%20started/004.png" width=20%>
@@ -39,7 +39,7 @@ A new screen will open with the microcontroller dysplayed on the right and a men
 <img src="https://github.com/geraldopugiallidepaiva/DigitalClock/blob/main/images/Getting%20started/005.png" width=50%>
 </p>
 
-A pop-up menu will appear with the possible attributions to the selected pin. Select "AD1_IN0", which corresponds to connect the pin to an Analog to Digital Converter input, more specifically, the input 0 from the ADC1 peripheral.
+A pop-up menu will appear with the possible attributions to the selected pin. Select <code>AD1_IN0</code>, which corresponds to connect the pin to an Analog to Digital Converter input, more specifically, the input 0 from the ADC1 peripheral.
 
 <p align="center">
 <img src="https://github.com/geraldopugiallidepaiva/DigitalClock/blob/main/images/Getting%20started/006.png" width=50%>
@@ -57,37 +57,37 @@ Repeat the process for the following pins and corresponding attributions:
 | `PB10` | `GPIO_Output` |
 | `PC7` | `GPIO_Output` |
 
-Click on "Timers" > "RTC" and make the same configuration as shown.
+Click on <code>Timers</code> &#8594; <code>RTC</code> and make the same configuration as shown.
 
 <p align="center">
 <img src="https://github.com/geraldopugiallidepaiva/DigitalClock/blob/main/images/Getting%20started/012.png" width=50%>
 </p>
 
-Then, click on the upper tab named "Clock Configuration" and check the highlighted fields to correspond the selections and values.
+Then, click on the upper tab named <code>Clock Configuration</code> and check the highlighted fields to correspond the selections and values.
 
 <p align="center">
 <img src="https://github.com/geraldopugiallidepaiva/DigitalClock/blob/main/images/Getting%20started/007.png" width=50%>
 </p>
 
-Click on "Project Manager" and insert the name of the project in the first field, select the destination folder for the project in the second field and select the Toolchain IDE as "SW4STM32".
+Click on <code>Project Manager</code> and insert the name of the project in the first field, select the destination folder for the project in the second field and select the Toolchain IDE as <code>SW4STM32</code>.
 
 <p align="center">
 <img src="https://github.com/geraldopugiallidepaiva/DigitalClock/blob/main/images/Getting%20started/008.png" width=50%>
 </p>
 
-Click on "Code Generator" and make sure the select items correspond to the image below.
+Click on <code>Code Generator</code> and make sure the select items correspond to the image below.
 
 <p align="center">
 <img src="https://github.com/geraldopugiallidepaiva/DigitalClock/blob/main/images/Getting%20started/009.png" width=50%>
 </p>
 
-Click on "GENERATE CODE".
+Click on <code>GENERATE CODE</code>.
 
 <p align="center">
 <img src="https://github.com/geraldopugiallidepaiva/DigitalClock/blob/main/images/Getting%20started/010.png" width=50%>
 </p>
 
-Click on "Open Project" and the System Workbench for STM32 software will open and import the corresponding project from STM32CubeMX.
+Click on <code>Open Project</code> and the System Workbench for STM32 software will open and import the corresponding project from STM32CubeMX.
 
 <p align="center">
 <img src="https://github.com/geraldopugiallidepaiva/DigitalClock/blob/main/images/Getting%20started/011.png" width=50%>
@@ -114,16 +114,34 @@ Browse for the "library" folder previously downloaded and make sure to select al
 <img src="https://github.com/geraldopugiallidepaiva/DigitalClock/blob/main/images/Getting%20started/015.png" width=50%>
 </p>
 
-In the "example" project, click on "File" &#8594; "Properties"
+In the "example" project, click on <code>File</code> &#8594; <code>Properties</code>
 
 <p align="center">
 <img src="https://github.com/geraldopugiallidepaiva/DigitalClock/blob/main/images/Getting%20started/016.png" width=50%>
 </p>
 
-Go to "C/C++ Build" &#8594; "Properties"
+Go to <code>C/C++ Build</code> &#8594; <code>Settings<code> &#8594; <code>MCU GCC Compiler<code> &#8594; <code>Includes<code>. Under the Include paths, click on the first icon on the left
 
 <p align="center">
-<img src="https://github.com/geraldopugiallidepaiva/DigitalClock/blob/main/images/Getting%20started/016.png" width=50%>
+<img src="https://github.com/geraldopugiallidepaiva/DigitalClock/blob/main/images/Getting%20started/017.png" width=50%>
+</p>
+
+Insert the "library" folder location, based on the workspace location (in the example, the library folder was copied inside the project location)
+
+<p align="center">
+<img src="https://github.com/geraldopugiallidepaiva/DigitalClock/blob/main/images/Getting%20started/018.png" width=50%>
+</p>
+
+Go to <code>C/C++ General</code> &#8594; <code>Paths and Symbols<code>. Under the Source Location, click on the <code>Add Folder</code> button
+
+<p align="center">
+<img src="https://github.com/geraldopugiallidepaiva/DigitalClock/blob/main/images/Getting%20started/019.png" width=50%>
+</p>
+
+Add the "library" folder
+
+<p align="center">
+<img src="https://github.com/geraldopugiallidepaiva/DigitalClock/blob/main/images/Getting%20started/020.png" width=50%>
 </p>
 
 # Library use
