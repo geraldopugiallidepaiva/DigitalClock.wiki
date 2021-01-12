@@ -5,7 +5,7 @@ In order to use the libraries and examples provided in this page, it is necessar
 
 # Dependencies
 Thle Digital Clock library uses the [4ilo/HD44780-Stm32HAL](https://github.com/4ilo/HD44780-Stm32HAL/tree/master/lcd_lib) LCD libraries lcd.c and lcd.h  properly revised to fit the application, which are already included in the library files. It also uses [LCDKPD4NUCLEO_F401](https://gitlab.com/joaomorenorf/lcdkpd4nucleo_f401) keypad libraries lcdkpd4stm32f401.c and lcdkpd4stm32f401.h properly modified to fit the application, which are also already included in the library files.
-Furthermore, ST HAL library is necessary for GPIO, ADC and RTC initialization, and the correct pin and peripheral initialization using the STM32CubeMX software and also must be properly added and configured for use in System Workbench for STM32. The procedures are described below for the NUCLEO-F103RB Board and the LCD Shield. When necessary, the steps must be altered for the specific devices used.
+Furthermore, ST HAL library is necessary for GPIO, ADC and RTC initialization, and the correct pin and peripheral initialization using the STM32CubeMX software and also must be properly added and configured for use in System Workbench for STM32. The procedures are described below for the NUCLEO-F103RB Board and the LCD Shield, but apply to any NUCLEO Board. When necessary, the steps must be altered for the specific devices used.
 
 # Configuration procedures
 ## STM32CubeMX
