@@ -156,3 +156,4 @@ Open the <code>main.c</code> file and include the following files in the <code>I
 /* USER CODE END Includes */
 ```
 
+[Back to the Home Page](https://github.com/geraldopugiallidepaiva/DigitalClock)
