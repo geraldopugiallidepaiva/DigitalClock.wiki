@@ -144,5 +144,15 @@ Add the "library" folder
 <img src="https://github.com/geraldopugiallidepaiva/DigitalClock/blob/main/images/Getting%20started/020.png" width=50%>
 </p>
 
-# Library use
+# Library usage
+
+Open the "main.c" file and include the following files in the <code>Include Section</code>
+
+```c
+/* USER CODE BEGIN Includes */
+#include "lcd.h"
+#include "lcdkpd4stm32f401.h"
+#include "RTC_DigitalClock.h"
+/* USER CODE END Includes */
+```
 
