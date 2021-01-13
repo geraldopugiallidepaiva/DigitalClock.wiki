@@ -141,7 +141,7 @@ Go to <code>C/C++ General</code> &#8594; <code>Paths and Symbols<code>. Under th
 Add the <code>library</code> folder
 
 <p align="center">
-<img src="https://github.com/geraldopugiallidepaiva/DigitalClock/blob/main/images/Getting%20started/020.png" width=100%>
+<img src="https://github.com/geraldopugiallidepaiva/DigitalClock/blob/main/images/Getting%20started/020.png" width=70%>
 </p>
 
 # Library usage
