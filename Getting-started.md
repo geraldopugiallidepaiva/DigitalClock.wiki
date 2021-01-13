@@ -90,7 +90,7 @@ Click on <code>GENERATE CODE</code>.
 Click on <code>Open Project</code> and the System Workbench for STM32 software will open and import the corresponding project from STM32CubeMX.
 
 <p align="center">
-<img src="https://github.com/geraldopugiallidepaiva/DigitalClock/blob/main/images/Getting%20started/011.png" width=100%>
+<img src="https://github.com/geraldopugiallidepaiva/DigitalClock/blob/main/images/Getting%20started/011.png" width=45%>
 </p>
 
 ## System Workbench for STM32
