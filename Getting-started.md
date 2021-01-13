@@ -94,9 +94,9 @@ Click on <code>Open Project</code> and the System Workbench for STM32 software w
 </p>
 
 ## System Workbench for STM32
-Download the library files from the [link](https://github.com/geraldopugiallidepaiva/DigitalClock/archive/main.zip) and extract the "library" folder.
+Download the library files from the [link](https://github.com/geraldopugiallidepaiva/DigitalClock/archive/main.zip) and extract the <code>library</code> folder.
 
-In the "example" project, click on <code>File</code> &#8594; <code>Import</code>
+In the <code>example</code> project, click on <code>File</code> &#8594; <code>Import</code>
 
 <p align="center">
 <img src="https://github.com/geraldopugiallidepaiva/DigitalClock/blob/main/images/Getting%20started/013.png" width=50%>
@@ -108,13 +108,13 @@ Go to <code>General</code> &#8594; <code>File System</code> and click Next.
 <img src="https://github.com/geraldopugiallidepaiva/DigitalClock/blob/main/images/Getting%20started/014.png" width=50%>
 </p>
 
-Browse for the "library" folder previously downloaded and make sure to select all the files inside, which are mandatory for the library to be properly used. Select the current project folder. Under the "Advanced" section, check the items accordingly.
+Browse for the <code>library</code> folder previously downloaded and make sure to select all the files inside, which are mandatory for the library to be properly used. Select the current project folder. Under the "Advanced" section, check the items accordingly.
 
 <p align="center">
 <img src="https://github.com/geraldopugiallidepaiva/DigitalClock/blob/main/images/Getting%20started/015.png" width=50%>
 </p>
 
-In the "example" project, click on <code>File</code> &#8594; <code>Properties</code>
+In the <code>example</code> project, click on <code>File</code> &#8594; <code>Properties</code>
 
 <p align="center">
 <img src="https://github.com/geraldopugiallidepaiva/DigitalClock/blob/main/images/Getting%20started/016.png" width=50%>
@@ -126,7 +126,7 @@ Go to <code>C/C++ Build</code> &#8594; <code>Settings<code> &#8594; <code>MCU GC
 <img src="https://github.com/geraldopugiallidepaiva/DigitalClock/blob/main/images/Getting%20started/017.png" width=50%>
 </p>
 
-Insert the "library" folder location, based on the workspace location (in the example, the library folder was copied inside the project location)
+Insert the <code>library</code> folder location, based on the workspace location (in the example, the library folder was copied inside the project location)
 
 <p align="center">
 <img src="https://github.com/geraldopugiallidepaiva/DigitalClock/blob/main/images/Getting%20started/018.png" width=50%>
@@ -138,7 +138,7 @@ Go to <code>C/C++ General</code> &#8594; <code>Paths and Symbols<code>. Under th
 <img src="https://github.com/geraldopugiallidepaiva/DigitalClock/blob/main/images/Getting%20started/019.png" width=50%>
 </p>
 
-Add the "library" folder
+Add the <code>library</code> folder
 
 <p align="center">
 <img src="https://github.com/geraldopugiallidepaiva/DigitalClock/blob/main/images/Getting%20started/020.png" width=50%>
@@ -146,7 +146,7 @@ Add the "library" folder
 
 # Library usage
 
-Open the "main.c" file and include the following files in the <code>Include Section</code>
+Open the <code>main.c</code> file and include the following files in the <code>Include Section</code>
 
 ```c
 /* USER CODE BEGIN Includes */
