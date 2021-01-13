@@ -129,7 +129,7 @@ Go to <code>C/C++ Build</code> &#8594; <code>Settings<code> &#8594; <code>MCU GC
 Insert the <code>library</code> folder location, based on the workspace location (in the example, the library folder was copied inside the project location)
 
 <p align="center">
-<img src="https://github.com/geraldopugiallidepaiva/DigitalClock/blob/main/images/Getting%20started/018.png" width=100%>
+<img src="https://github.com/geraldopugiallidepaiva/DigitalClock/blob/main/images/Getting%20started/018.png" width=50%>
 </p>
 
 Go to <code>C/C++ General</code> &#8594; <code>Paths and Symbols<code>. Under the Source Location, click on the <code>Add Folder</code> button
