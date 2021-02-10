@@ -160,14 +160,6 @@ Open the <code>main.c</code> file and include the following line in the <code>In
 /* USER CODE END Includes */
 ```
 
-Include the following lines in the <code>Infinite Loop Section</code>
-
-```c
-/* USER CODE BEGIN WHILE */
-	RTC_DC_Init();
-	while (1) {
-		RTC_DC_Display();
-		/* USER CODE END WHILE */
-```
+Then, the library is ready for use.
 
 [Back to the Home Page](https://github.com/geraldopugiallidepaiva/DigitalClock)
