@@ -152,14 +152,22 @@ Add the <code>library</code> folder
 
 # Library usage
 
-Open the <code>main.c</code> file and include the following files in the <code>Include Section</code>
+Open the <code>main.c</code> file and include the following line in the <code>Include Section</code>
 
 ```c
 /* USER CODE BEGIN Includes */
-#include "lcd.h"
-#include "lcdkpd4stm32f401.h"
 #include "RTC_DigitalClock.h"
 /* USER CODE END Includes */
+```
+
+Include the following lines in the <code>Infinite Loop Section</code>
+
+```c
+/* USER CODE BEGIN WHILE */
+	RTC_DC_Init();
+	while (1) {
+		RTC_DC_Display();
+		/* USER CODE END WHILE */
 ```
 
 [Back to the Home Page](https://github.com/geraldopugiallidepaiva/DigitalClock)
