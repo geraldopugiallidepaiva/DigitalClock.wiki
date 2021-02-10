@@ -63,6 +63,12 @@ Click on <code>Timers</code> &#8594; <code>RTC</code> and make the same configur
 <img src="https://github.com/geraldopugiallidepaiva/DigitalClock/blob/main/images/Getting%20started/012.png" width=100%>
 </p>
 
+Enable the RTC alarm interrupt through EXTI line 17.
+
+<p align="center">
+<img src="https://github.com/geraldopugiallidepaiva/DigitalClock/blob/main/images/Getting%20started/021.png" width=100%>
+</p>
+
 Then, click on the upper tab named <code>Clock Configuration</code> and check the highlighted fields to correspond the selections and values.
 
 <p align="center">
