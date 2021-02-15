@@ -175,3 +175,5 @@ This function provides a complete digital clock with alarm and configuration men
 Parameters:
 
 Returns:
+
+[Back to the Home Page](https://github.com/geraldopugiallidepaiva/DigitalClock)
