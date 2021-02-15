@@ -6,3 +6,5 @@ The following documents are available inside the project folder:
 * [STM32F103xB Datasheet](https://github.com/geraldopugiallidepaiva/DigitalClock/blob/main/documents/stm32f103rb.pdf)
 
 * [STM32F10xxx RTC Application Note example](https://github.com/geraldopugiallidepaiva/DigitalClock/blob/main/documents/cd00207941-clockcalendar-implementation-on-the-stm32f10xxx-microcontroller-rtc-stmicroelectronics.pdf)
+
+[Back to the Home Page](https://github.com/geraldopugiallidepaiva/DigitalClock)
